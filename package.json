@@ -10,6 +10,7 @@
     "feishu:ws": "node scripts/feishu-ws.mjs"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.0.4",
     "@larksuiteoapi/node-sdk": "^1.59.0",
     "next": "^15.2.9",
     "react": "^19.0.0",
